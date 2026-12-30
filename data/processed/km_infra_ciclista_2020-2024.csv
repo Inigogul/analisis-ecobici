@@ -1,0 +1,6 @@
+anio,km_acumulados_total,km_gobierno_central,km_alcaldias_unam,fuente,notas
+2020,420.44,308.65,111.78,"PDF Politica de Movilidad Ciclista CDMX 2018-2024, pag.14 (grafica)",Valor estimado digitalizando la grafica de barras (no hay etiqueta numerica en el PDF para este anio)
+2021,473.83,357.04,116.79,"PDF Politica de Movilidad Ciclista CDMX 2018-2024, pag.14 (grafica)",Valor estimado digitalizando la grafica de barras
+2022,522.21,403.75,118.46,"PDF Politica de Movilidad Ciclista CDMX 2018-2024, pag.14 (grafica)",Valor estimado digitalizando la grafica de barras
+2023,532.22,412.1,120.13,"PDF Politica de Movilidad Ciclista CDMX 2018-2024, pag.14 (grafica)",Valor estimado digitalizando la grafica de barras
+2024,535.54,413.47,122.07,"PDF Politica de Movilidad Ciclista CDMX 2018-2024, pag.14 y texto pag.14",Total y Gobierno Central son los valores exactos publicados en el texto del PDF (datos a agosto de 2024); Alcaldias y UNAM = total - gobierno central

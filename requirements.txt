@@ -1,0 +1,21 @@
+# Datos
+pandas>=2.0
+pyarrow          # lectura/escritura de parquet desde pandas
+duckdb>=1.0
+
+# Geoespacial
+geopandas>=0.14
+shapely>=2.0
+
+# Gráficas
+matplotlib
+
+# Regresión diferencias en diferencias
+pyfixest
+
+# Notebooks
+jupyter
+ipykernel
+
+numpy
+requests

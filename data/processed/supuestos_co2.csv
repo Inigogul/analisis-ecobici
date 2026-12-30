@@ -1,0 +1,4 @@
+escenario,sustitucion,fuente_sustitucion,rodeo,g_co2_km,fuente_g
+Bajo,0.07,"Fishman et al. (2014), Washington D.C.: ciudad con mucho transporte público",1.2,115.5,"CONUEE, catalogo de rendimientos de combustible 2027"
+Medio,0.1,"Estudio de Movilidad Ciclista 2017 (UNAM-SEDEMA), Fig. 23: auto + taxi",1.3,192.5,"CONUEE, catalogo de rendimientos de combustible 2027"
+Alto,0.2,Encuesta ECOBICI 2018 (SEDEMA): 20% dejó de usar auto/taxi,1.4,231.0,"CONUEE, catalogo de rendimientos de combustible 2027"

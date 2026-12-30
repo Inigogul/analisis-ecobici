@@ -1,0 +1,13 @@
+# Datos pesados
+data/raw/*
+!data/raw/ecobicis/
+data/raw/ecobicis/*
+!data/raw/ecobicis/catlogo-de-colonias.json
+data/processed/parquet/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
